@@ -4,6 +4,8 @@ We hebben goed zitten brainstormen. We wilde iets leuks maken wat niet te voor d
 Wij hadden bedacht om een boekenkast in de browser te maken waar je de jaarboeken van de tweedejaars in kon bekijken. In de jaarboeken staan dan foto's van alle studenten in het tweede jaar.
 
 # Ontwerpen
+## Datamodel ontwerpen
+
 # Bouwen
 ## Svelte installatie
 Svelte installeren was geen probleem, we hadden afgesproken eerst de functionaliteiten werkend te krijgen en daarna pas de styling toe te passen. De functionaliteiten zijn. Laat een lijst met jaarboeken zien, laat de details van een jaarboek zien wanneer de gebruiker er op klikt. Dit moet allemaal data zijn die uit prismic.io komt.
