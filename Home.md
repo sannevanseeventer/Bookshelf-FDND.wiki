@@ -11,6 +11,9 @@ Svelte installeren was geen probleem, we hadden afgesproken eerst de functionali
 ## Prismic.io installatie
 De Prismic installatie was wel anders dan waar we voorheen mee gewerkt hebben. Het ging goed alleen was het wel een hele nieuwe omgeving. De slice machine was onduidelijk in het begin omdat je een beetje wordt los gelaten. Uiteindelijk kwam ik er achter dat sommige velden verplicht zijn zoals je uid.
 
+## Prismic data in sveltekit
+Nadat alles geinstalleerd was konden we beginnen met het datamodel in prismic. We hadden al snel de homepage werkend gekregen. We wilde ook een detail pagina maken met de squads er in. Dit ging wat minder makkelijk. We hebben heel veel verschillende mogenlijkheden geprobeerd. Uiteindelijk was het gelukt om de juiste url te krijgen wanneer je op de overzichtspagina op een element klikte alleen werden we nog niet goed geredirect. Pas toen we sveltekit routing begrepen werkte dit pas. We hebben een volder met `boek` gemaakt en daarin een volder `[uid]`. Daar binnenin zit `+page.svelte` en `+page.server.js`.
+
 ## Prismic.io in Sveltekit
 
 
