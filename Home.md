@@ -15,9 +15,10 @@ De Prismic installatie was wel anders dan waar we voorheen mee gewerkt hebben. H
 Nadat alles geinstalleerd was konden we beginnen met het datamodel in prismic. We hadden al snel de homepage werkend gekregen. We wilde ook een detail pagina maken met de squads er in. Dit ging wat minder makkelijk. We hebben heel veel verschillende mogenlijkheden geprobeerd. Uiteindelijk was het gelukt om de juiste url te krijgen wanneer je op de overzichtspagina op een element klikte alleen werden we nog niet goed geredirect. Pas toen we sveltekit routing begrepen werkte dit pas. We hebben een volder met `boek` gemaakt en daarin een volder `[uid]`. Daar binnenin zit `+page.svelte` en `+page.server.js`.
 
 ## Prismic data loopen
-We hebben de website zo ontworpen dat er 20 members per pagina getoond kunnen worden. Omdat er meer dan 20 mensen in de prismic data zit is dit een uitdaging. We hebben nu een loop van 20 mensen. Dat doen we zo. ```
+We hebben de website zo ontworpen dat er 20 members per pagina getoond kunnen worden. Omdat er meer dan 20 mensen in de prismic data zit is dit een uitdaging. We hebben nu een loop van 20 mensen. Dat doen we zo. 
+```
 <div id="card-container" class="container">
-            {#each slice.items as item, index (item.slug.text)}
+{#each slice.items as item, index (item.slug.text)}
               {#if index < currentItemIndex}
                 <!-- Skip items that have already been rendered -->
               {:else if currentPage === 1 && index < currentItemIndex + 20}
@@ -34,7 +35,8 @@ We hebben de website zo ontworpen dat er 20 members per pagina getoond kunnen wo
                   </div>
                 {/if}
             {/each}
-          </div>```
+          </div>
+```
 
 
 # Testen
