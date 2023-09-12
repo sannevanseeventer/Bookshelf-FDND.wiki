@@ -16,26 +16,26 @@ Nadat alles geinstalleerd was konden we beginnen met het datamodel in prismic. W
 
 ## Prismic data loopen
 We hebben de website zo ontworpen dat er 20 members per pagina getoond kunnen worden. Omdat er meer dan 20 mensen in de prismic data zit is dit een uitdaging. We hebben nu een loop van 20 mensen. Dat doen we zo. 
-```
+```javascript
 <div id="card-container" class="container">
-{#each slice.items as item, index (item.slug.text)}
-              {#if index < currentItemIndex}
-                <!-- Skip items that have already been rendered -->
-              {:else if currentPage === 1 && index < currentItemIndex + 20}
-                <!-- Render the next 20 items on page 1 -->
-                  <div class="card-item">
-                    <div class="inner-card">
-                      {#if !item.image.url}
-                        <img class="yearbook-image" src="/img/placeholder-image.jpg" alt="" />
-                      {:else}
-                        <img class="yearbook-image" src={item.image.url} alt={item.image.alt} />
-                      {/if}
-                        <p>{item.name[0].text}</p>
-                    </div>
-                  </div>
-                {/if}
-            {/each}
+  {#each slice.items as item, index (item.slug.text)}
+    {#if index < currentItemIndex}
+
+    {:else if currentPage === 1 && index < currentItemIndex + 20}
+    <!-- Render the next 20 items on page 1 -->
+    <div class="card-item">
+      <div class="inner-card">
+        {#if !item.image.url}
+          <img class="yearbook-image" src="/img/placeholder-image.jpg" alt="" />
+        {:else}
+          <img class="yearbook-image" src={item.image.url} alt={item.image.alt} />
+        {/if}
+          <p>{item.name[0].text}</p>
           </div>
+       </div>
+    {/if}
+  {/each}
+</div>
 ```
 
 
