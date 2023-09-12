@@ -17,6 +17,20 @@ De Prismic installatie was wel anders dan waar we voorheen mee gewerkt hebben. H
 ## Prismic data in sveltekit
 Nadat alles geinstalleerd was konden we beginnen met het datamodel in prismic. We hadden al snel de homepage werkend gekregen. We wilde ook een detail pagina maken met de squads er in. Dit ging wat minder makkelijk. We hebben heel veel verschillende mogenlijkheden geprobeerd. Uiteindelijk was het gelukt om de juiste url te krijgen wanneer je op de overzichtspagina op een element klikte alleen werden we nog niet goed geredirect. Pas toen we sveltekit routing begrepen werkte dit pas. We hebben een volder met `boek` gemaakt en daarin een volder `[uid]`. Daar binnenin zit `+page.svelte` en `+page.server.js`.
 
+Hier is hoe de `+page.server.js` in elkaar zit
+```javascript
+import { createClient } from "$lib/prismicio"
+
+export async function load({fetch, request, params }){
+  const client = createClient({fetch, request})
+
+  const document = await client.getByUID('yearbook', params.uid)
+
+  return document.data
+}
+```
+We willen natuurlijk de juiste pagina laden met de juiste data. Als de gebruiker op een jaarboek klikt in het overzicht dat klikt hij op de slug van dat boek. De slug komt overeen met het uid van de pagina yearbook. Doormiddel het woordje `params` weet de server wat er aangeklikt is en kunnen we daar naartoe routen en de juiste data ophalen.
+
 ## Prismic data loopen
 We hebben de website zo ontworpen dat er 20 members per pagina getoond kunnen worden. Omdat er meer dan 20 mensen in de prismic data zit is dit een uitdaging. We hebben nu een loop van 20 mensen. Dat doen we zo. 
 ```javascript
