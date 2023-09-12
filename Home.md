@@ -58,3 +58,4 @@ Omdat we een boek maken moet de loop opgesplits worden in meerdere delen. Elk de
 
 # Testen
 # Integreren
+Doormiddel van app.netlify.com kunnen we de sveltekit omgeving hosten met sveltekit geinstalleerd. 
