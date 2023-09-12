@@ -5,7 +5,7 @@ Wij hadden bedacht om een boekenkast in de browser te maken waar je de jaarboeke
 
 # Ontwerpen
 ## Datamodel ontwerpen
-[plaatje van die vage tekening]
+[plaatje van die tekening]
 
 # Bouwen
 ## Svelte installatie
