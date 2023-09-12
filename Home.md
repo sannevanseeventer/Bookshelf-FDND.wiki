@@ -23,14 +23,14 @@ We hebben de website zo ontworpen dat er 20 members per pagina getoond kunnen wo
 
     {:else if currentPage === 1 && index < currentItemIndex + 20}
     <!-- Render the next 20 items on page 1 -->
-    <div class="card-item">
-      <div class="inner-card">
-        {#if !item.image.url}
-          <img class="yearbook-image" src="/img/placeholder-image.jpg" alt="" />
-        {:else}
-          <img class="yearbook-image" src={item.image.url} alt={item.image.alt} />
-        {/if}
-          <p>{item.name[0].text}</p>
+      <div class="card-item">
+        <div class="inner-card">
+          {#if !item.image.url}
+            <img class="yearbook-image" src="/img/placeholder-image.jpg" alt="" />
+          {:else}
+            <img class="yearbook-image" src={item.image.url} alt={item.image.alt} />
+          {/if}
+            <p>{item.name[0].text}</p>
           </div>
        </div>
     {/if}
