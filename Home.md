@@ -37,7 +37,7 @@ We hebben de website zo ontworpen dat er 20 members per pagina getoond kunnen wo
   {/each}
 </div>
 ```
-
+Omdat we een boek maken moet de loop opgesplits worden in meerdere delen. Elk deel moet weten waar de loop is opgehouden en het hervatten waar deze gebleven is. Dit is nog een uitdaging maar we denken wel dat het moet lukken.
 
 # Testen
 # Integreren
