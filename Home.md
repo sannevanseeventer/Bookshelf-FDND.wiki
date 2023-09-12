@@ -7,6 +7,10 @@ Wij hadden bedacht om een boekenkast in de browser te maken waar je de jaarboeke
 ## Datamodel ontwerpen
 [plaatje van die tekening]
 
+## Eerste versie van het boek
+![image](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/assets/60781257/5b6c6818-0707-491f-bd4e-a38e62d62dac)
+![image](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/assets/60781257/1c7c6821-e065-4615-9554-784f241eee9c)
+
 # Bouwen
 ## Svelte installatie
 Svelte installeren was geen probleem, we hadden afgesproken eerst de functionaliteiten werkend te krijgen en daarna pas de styling toe te passen. De functionaliteiten zijn. Laat een lijst met jaarboeken zien, laat de details van een jaarboek zien wanneer de gebruiker er op klikt. Dit moet allemaal data zijn die uit prismic.io komt.
