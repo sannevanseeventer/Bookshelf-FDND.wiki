@@ -8,7 +8,7 @@ Wij hadden bedacht om een boekenkast in de browser te maken waar je de jaarboeke
 [plaatje van die tekening]
 
 ## Schetsen
-## Mobile en desktop schets
+Mobile en desktop schets
 ![schetsen](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/assets/112857444/bd47ff89-947b-409a-b406-16e91ecee9a9)
 
 ## Eerste versie van het boek
