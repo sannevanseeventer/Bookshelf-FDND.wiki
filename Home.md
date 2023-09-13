@@ -61,6 +61,22 @@ We hebben de website zo ontworpen dat er 20 members per pagina getoond kunnen wo
 ```
 Omdat we een boek maken moet de loop opgesplits worden in meerdere delen. Elk deel moet weten waar de loop is opgehouden en het hervatten waar deze gebleven is. Dit is nog een uitdaging maar we denken wel dat het moet lukken.
 
+De dag nadat dit geschreven was hadden we de oplossing gevonden. Je kan aangeven hoe veel items je wilt hebben uit je data. Met een foreach die er zo uit ziet `{#each slice.items.slice(0, 20) as item}` kan je de eerste 20 items ophalen. De volgende loop ziet er dan zo uit:
+```javascript
+{#each slice.items.slice(20, 40) as item}
+  <div class="card-item">
+    <div class="inner-card">
+      {#if !item.image.url}
+        <img class="yearbook-image" src="/img/placeholder-image.jpg" alt="" />
+      {:else}
+        <img class="yearbook-image" src={item.image.url} alt={item.image.alt} />
+      {/if}
+      <p>{item.name[0].text}</p>
+    </div>
+  </div>
+{/each}
+```
+
 # Testen
 # Integreren
 Doormiddel van app.netlify.com kunnen we de sveltekit omgeving hosten met sveltekit geinstalleerd. 
