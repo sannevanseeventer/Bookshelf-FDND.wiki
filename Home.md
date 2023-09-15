@@ -1,1 +1,9 @@
-Welcome to the your-tribe-for-life-squad-page wiki!
+[Analyseren 🔬](/wiki/Analyseren-🔬)
+
+[Ontwerpen 🖼](/wiki/Ontwerpen-🖼%EF%B8%8F)
+
+Bouwen
+
+Integreren
+
+Testen
