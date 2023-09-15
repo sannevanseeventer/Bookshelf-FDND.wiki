@@ -2,8 +2,8 @@
 
 * [Ontwerpen 🖼](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/wiki/Ontwerpen-🖼%EF%B8%8F)
 
-* [Bouwen ⚒](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/wiki/Bouwen-⚒%EF%B8%8F)
+* [Bouwen ⚒️](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/wiki/Bouwen-⚒%EF%B8%8F)
 
-* [Integreren ⛓](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/wiki/Integreren-⛓%EF%B8%8F)
+* [Integreren ⛓️](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/wiki/Integreren-⛓%EF%B8%8F)
 
 * [Testen 🧪](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/wiki/Testen-🧪)
