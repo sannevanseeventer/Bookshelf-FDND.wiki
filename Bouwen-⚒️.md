@@ -61,3 +61,28 @@ De dag nadat dit geschreven was hadden we de oplossing gevonden. Je kan aangeven
   </div>
 {/each}
 ```
+## Responsive boek
+Omdat het boek niet goed er uit zag op een resolutie van een telefoon heb ik het boek verborgen in mobiele weergaven en een andere section met daarin een andere loop beeld gegeven. Dit is wel in de zelfde stijl als het inhoud van het boek maar je kan de bladzijde niet omslaan. Dit is wel iets wat ik wil toevoegen maar ik denk dat dit een "could" have functie is. Dit is hoe de mobiele section er uit ziet:
+```html
+<section class="mobile-book" data-slice-type={slice.slice_type} data-slice-variation={slice.variation}>
+
+  <div class="mobile-book">
+    <p>FDND laatstejaars studenten {context.title}</p>
+    <div id="card-container" class="container">
+      {#each slice.items as item}
+        <div class="card-item">
+          <div class="inner-card">
+            {#if !item.image.url}
+              <img class="yearbook-image" src="/img/placeholder-image.jpg" alt="" />
+            {:else}
+              <img class="yearbook-image" src={item.image.url} alt={item.image.alt} />
+            {/if}
+            <p>{item.name[0].text}</p>
+          </div>
+        </div>
+      {/each}
+    </div>
+  </div>
+
+</section>
+```
