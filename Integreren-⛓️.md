@@ -1,0 +1,1 @@
+Doormiddel van app.netlify.com kunnen we de sveltekit omgeving hosten met sveltekit geinstalleerd. 
