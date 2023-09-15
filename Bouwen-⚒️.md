@@ -61,6 +61,75 @@ De dag nadat dit geschreven was hadden we de oplossing gevonden. Je kan aangeven
   </div>
 {/each}
 ```
+
+## Tekenen in het jaarboek
+We wilde graag iets speels toevoegen voor de gebruiker. Op het internet zagen we dat als je zoekt naar "high school yearbook" er heel veel in getekend wordt. Soms zijn het handtekeningen en soms zijn het brilletjes op de foto's van de studenten. In Figma hebben we een potlood gemaakt waar je op kan klikken om de teken functie aan en uit te zetten. Dit is omdat je niet kan tekenen en kan klikken op de webpagina tegelijk.
+
+De tekenfunctie is nu nog wel minimaal. We kregen het canvas niet helemaal juist dus de grootte is nu met pixels aangegeven. Dit is omdat als we het in procenten aangeven de tekening heel vaag en uitgerekt wordt. Het is wel leuk om te kunnen tekenen. Dit is hoe de JavaScript er achter eruit ziet:
+```javascript
+function toggleDraw() {
+  var canvas = document.getElementById("drawing-canvas");
+  
+  // Get the current value of the pointer-events property
+  var currentPointerEvents = canvas.style.pointerEvents || "none";
+
+  // Toggle the pointer-events property
+  if (currentPointerEvents === "auto") {
+    canvas.style.pointerEvents = "none";
+  } else {
+    canvas.style.pointerEvents = "auto";
+  }
+}
+
+// Get the drawing canvas element
+const canvas = document.querySelector('.drawing-canvas');
+const ctx = canvas.getContext('2d');
+
+// Set the canvas size
+canvas.width = canvas.clientWidth;
+canvas.height = canvas.clientHeight;
+
+// Variables
+let isDrawing = false;
+let lastX = 0;
+let lastY = 0;
+let brushSize = 2; // You can set the desired default brush size
+let brushColor = "#141414"; // Default brush color (black)
+
+function startDrawing(e) {
+  isDrawing = true;
+  [lastX, lastY] = [e.offsetX, e.offsetY];
+}
+
+function draw(e) {
+  if (!isDrawing) return;
+  const [x, y] = [e.offsetX, e.offsetY];
+
+  // Draw on the client's canvas with circular strokes
+  ctx.lineCap = "round"; // Set the line cap to round for circular strokes
+  ctx.beginPath();
+  ctx.moveTo(lastX, lastY);
+  ctx.lineTo(x, y);
+
+  // Set the line thickness and color
+  ctx.lineWidth = brushSize;
+  ctx.strokeStyle = brushColor;
+  ctx.stroke();
+
+  [lastX, lastY] = [x, y];
+}
+
+function stopDrawing() {
+  isDrawing = false;
+}
+
+// Add event listeners to handle drawing
+canvas.addEventListener('mousedown', startDrawing);
+canvas.addEventListener('mousemove', draw);
+canvas.addEventListener('mouseup', stopDrawing);
+canvas.addEventListener('mouseout', stopDrawing);
+```
+
 ## Responsive boek
 Omdat het boek niet goed er uit zag op een resolutie van een telefoon heb ik het boek verborgen in mobiele weergaven en een andere section met daarin een andere loop beeld gegeven. Dit is wel in de zelfde stijl als het inhoud van het boek maar je kan de bladzijde niet omslaan. Dit is wel iets wat ik wil toevoegen maar ik denk dat dit een "could" have functie is. Dit is hoe de mobiele section er uit ziet:
 ```javascript
