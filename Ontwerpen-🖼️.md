@@ -1,4 +1,3 @@
-# Ontwerpen
 ## Datamodel ontwerpen
 [plaatje van die tekening]
 
