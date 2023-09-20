@@ -9,7 +9,7 @@ Eerste schetsen van onze online boekenkast in de studieomgeving van FDND.
 ![schetsen-64](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/assets/112857444/d4f0c862-16ec-4d82-a862-56166a4fd8c5)
 ![schetsen3-69](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/assets/112857444/f54ef4b0-7c46-4c88-99b0-919d8befd29e)
 
-## breakdownschets
+## Breakdownschets
 Breakdownschets van de online boekenkast. De books worden items in een slice. De background gaat Sanne illustreren. 
 
 <br>
