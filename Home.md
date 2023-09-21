@@ -6,7 +6,7 @@ Welkom in de wiki van ons project. Hier staan de volgende onderdelen van de dlc 
 
 * [3.Bouwen ⚒️](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/wiki/Bouwen-⚒%EF%B8%8F)
 
-* [4.Integreren ⛓️](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/wiki/Integreren-⛓%EF%B8%8F)
+* [4.Integreren ⛓️](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/wiki/4.-Integreren-%E2%9B%93%EF%B8%8F)
 
 * [5.Testen 🧪](https://github.com/sannevanseeventer/your-tribe-for-life-squad-page/wiki/Testen-🧪)
 
